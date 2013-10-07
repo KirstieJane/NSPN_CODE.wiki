@@ -10,18 +10,35 @@ We need a manual! There are so many different ways of analyzing these scans that
 
 All the registrations are in the REG folder which is at the same level as the DTI and MPRAGE folders.
 
+**MPRAGE to MNI**
+
+The MPRAGE can be registered to MNI152 space either linearly or non-linearly. Each REG folder should contain:
+
+* highres_TO_MNI152.mat
+* highres_TO_MNI152_nl.nii.gz
+* MNI152_TO_highres.mat
+* MNI152_TO_highres_nl.nii.gz
+
+**MPRAGE to SURF**
+
+The MPRAGE can also be registered to it's individual freesurfer space. Each REG folder should contain:
+
+* highres_TO_freesurfer.mat
+* freesurfer_TO_highres.mat
+
 **B0 to MPRAGE**
 
 Every B0 can be registered to the highres image using either a 12 parameter affine registration, or BBR.
 
 Therefore the REG folder should contain 6 folders called B0_"eddy_b0_number" (eg: B0_00 or B0_14 etc) and inside each of these will be the forward and backward .mat files.
 
-Example directory: *B0_00*
-* dti_ec_00_TO_high_res_fast_seg.nii.gz
-* dti_ec_00_TO_high_res_fast_wmedge.nii.gz
-* dti_ec_00_TO_high_res.mat
-* dti_ec_00_TO_high_res.nii.gz
-* dti_ec_00_TO_high_res_init.mat
-* high_res_TO_dti_ec_00.mat
+Example directory: B0_00
+* dti_ec_00_TO_highres_fast_seg.nii.gz
+* dti_ec_00_TO_highres_fast_wmedge.nii.gz
+* dti_ec_00_TO_highres.mat
+* dti_ec_00_TO_highres.nii.gz
+* dti_ec_00_TO_highres_init.mat
+* highres_TO_dti_ec_00.mat
 
-The important ones here are
+The important ones here are dti_ec_00_TO_highres.mat
+
