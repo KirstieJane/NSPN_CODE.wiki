@@ -1,6 +1,10 @@
 We need a manual! There are so many different ways of analyzing these scans that I'm going round in circles!
 
-### NUMBER OF B0S
+### DIRECTORY STRUCTURE
+
+* subid (06, 07, 08)  
+    + location (CBSU, WBIC, UCL)
+        - scan type (DTI_2A, DTI_2B, MPRAGE, REG)
 
 
 
