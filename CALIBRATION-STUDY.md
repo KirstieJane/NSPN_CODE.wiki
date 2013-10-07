@@ -24,9 +24,29 @@ Within the DTI directories:
             * Folder:
                 + SPLIT - contains 4D eddy corrected file as 3D volumes
     + SPLIT - contains original 4D file as 3D volumes
-    + ORIGINAL
-    + EXCL_VOL31
+    + ORIGINAL - analyses done on all the data
+    + EXCL_VOL31 - analyses done on the data that is the same across the sites
 
+Within one of the analysis directories (ORIGINAL or EXCL_VOL31):
+
+* Number of B0s included (eg: B0S_1, B0S_2 etc)
+    * B0s order (all the possible orders for each set of eddy corrected data)
+        * AVERAGED or SEPARATE
+            * Files:
+                * bvals
+                * dti_ec_brain.nii.gz
+                * bvecs
+                * dti_ec.nii.gz
+                * dti_ec_brain_mask.nii.gz
+                * vols_list
+                * vols_path_list
+            * Folders:
+                * FDT (contains the output from fitting the tensor)
+                * LOGS
+                * MASK_MNI_TO_DTI
+                * TBSS
+ 
+08/UCL/DTI_2A/EXCL_VOL31/B0S_4/B0_ORDER_00_14_27_41/
 Within the SPLIT directories (EDDY
 ***
 
