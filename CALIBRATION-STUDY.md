@@ -41,13 +41,37 @@ Within one of the analysis directories (ORIGINAL or EXCL_VOL31):
                 * vols_list
                 * vols_path_list
             * Folders:
-                * FDT (contains the output from fitting the tensor)
+                * FDT
+                    * 08_FA.nii.gz
+                    * 08_L1.nii.gz
+                    * 08_L2.nii.gz
+                    * 08_L23.nii.gz
+                    * 08_L3.nii.gz
+                    * 08_MD.nii.gz
+                    * 08_MO.nii.gz
+                    * 08_S0.nii.gz
+                    * 08_V1.nii.gz
+                    * 08_V2.nii.gz
+                    * 08_V3.nii.gz
                 * LOGS
                 * MASK_MNI_TO_DTI
+                    * Registration method (Eg: MNI_FNIRT_MPRAGE_BBR_B0)
+                        * bodycc_FA.txt
+                        * bodycc_MD.txt
+                        * bodycc.nii.gz
+                        * bodycc_vol.txt
                 * TBSS
- 
-08/UCL/DTI_2A/EXCL_VOL31/B0S_4/B0_ORDER_00_14_27_41/
-Within the SPLIT directories (EDDY
+                    * origdata
+                    * FA
+                        * 08_FA_FA_mask.nii.gz
+                        * 08_FA_FA_to_target_warp.msf
+                        * 08_FA_FA.nii.gz
+                        * 08_FA_FA_to_target_warp.nii.gz
+                        * 08_FA_FA_to_target.log
+                        * 08_FA_FA_to_target.mat
+                        * reverse_fnirt_warp.nii.gz
+                        * target.nii.gz
+
 ***
 
 ### REGISTRATIONS
