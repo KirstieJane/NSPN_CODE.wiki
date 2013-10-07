@@ -6,6 +6,14 @@ We need a manual! There are so many different ways of analyzing these scans that
     + location (CBSU, WBIC, UCL)
         - scan type (DTI_2A, DTI_2B, MPRAGE, REG)
 
+Within the DTI directories:
+
+* Files: bvals bvecs_orig dti_dcm2nii.nii.gz
+* Directories:
+    + EDDY_CORRECT_SPLIT
+    + SPLIT
+    + ORIGINAL
+    + EXCL_VOL31
 
 
 ***
