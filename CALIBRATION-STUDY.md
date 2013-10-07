@@ -8,14 +8,26 @@ We need a manual! There are so many different ways of analyzing these scans that
 
 Within the DTI directories:
 
-* Files: bvals bvecs_orig dti_dcm2nii.nii.gz
+* Files:
+    - bvals
+    - bvecs_orig
+    - dti_dcm2nii.nii.gz
 * Directories:
     + EDDY_CORRECT_SPLIT
-    + SPLIT
+        - Folders called B0_"eddy_vol_number" (eg: B0_00) that each contain:
+            * Files:
+                + bvecs_rot00
+                + dti_ec_00_brain_mask.nii.gz
+                + dti_ec_00_brain.nii.gz
+                + dti_ec_00.ecclog
+                + dti_ec_00.nii.gz
+            * Folder:
+                + SPLIT - contains 4D eddy corrected file as 3D volumes
+    + SPLIT - contains original 4D file as 3D volumes
     + ORIGINAL
     + EXCL_VOL31
 
-
+Within the SPLIT directories (EDDY
 ***
 
 ### REGISTRATIONS
