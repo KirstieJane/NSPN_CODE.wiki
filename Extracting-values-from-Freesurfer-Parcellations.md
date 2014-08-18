@@ -10,7 +10,9 @@ The schemes I am currently implementing are:
 
 The useful bits of code are
 
+* `freesurfer_lobes.sh`
 * `freesurfer_extract_rois.sh`
+* `freesurfer_extract_dti_rois.sh`
 
 There's a helpful color lookup table saved in the same folder as these bits of code that needs to be there (totally fine if you download the whole repo, problematic if you're downloading bits of code separately)
 
