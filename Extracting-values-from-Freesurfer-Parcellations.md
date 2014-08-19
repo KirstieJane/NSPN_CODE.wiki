@@ -13,6 +13,7 @@ The useful bits of code are
 * `freesurfer_extract_rois.sh`
 * `freesurfer_extract_dti_rois.sh`    <--- useful if not running the code within NSPN
 * `freesurfer_combine_rois_stats.sh`
+* `create_data_dict.sh`
 
 There's a helpful color lookup table saved in the same folder as these bits of code that needs to be there (totally fine if you download the whole repo, problematic if you're downloading bits of code separately)
 
