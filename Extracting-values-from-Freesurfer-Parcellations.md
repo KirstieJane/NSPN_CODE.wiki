@@ -22,9 +22,10 @@ The useful bits of code are
 * `freesurfer_combine_rois_stats.sh`
 * `create_data_dict.sh`
 
-There's a helpful color lookup table saved in the same folder as these bits of code that needs to be there (totally fine if you download the whole repo, problematic if you're downloading bits of code separately)
+There are two helpful color lookup tables saved in the same folder as these bits of code that needs to be there (totally fine if you download the whole repo, problematic if you're downloading bits of code separately)
 
 * `LobesStrictLUT.txt`
+* `parc500LUT.txt`
 
 ### Combine parcellation labels into lobes
 
@@ -32,11 +33,18 @@ The first piece of code is `freesurfer_lobes.sh` which combines the parcellation
 
 ### Extract values for each subject
 
-The main body of code is `freesurfer_extract_rois.sh` which first transforms the DTI (FA, MD, L1, L23, MO, sse) and MPM (R1, R2s, MT, PDw) files into freesurfer space, registering using bbregister on the B0 file for the DTI files and transforming in the same way that the original R1 file was transformed by recon-all for the MPM files. Note that it actually first multiplies the MD, L1, L23 and R2s files by 1000 before transforming them because freesurfer doesn't calculate past a few decimal places.
+The main body of code is `freesurfer_extract_rois.sh` which completes the following steps:
 
-`freesurfer_extract_rois.sh` then uses the freesurfer command `mri_segstats` to extract values for each region defined in a color look up table (**NOT CREATED YET FOR 500 PARCELLATION SCHEME**) for each of the schemes listed above.
+1. Transforms the DTI (FA, MD, L1, L23, MO, sse) and MPM (R1, R2s, MT, A) files into freesurfer space  
+    * `bbregister` on the B0 file for the DTI files then `mri_vol2vol` for the calculated DTI files
+    * `mri_vol2vol` with `reg-header` option for the MPM files.  
+    This option transforms the other MPM measures in the same way that the original R1 file was transformed by recon-all.  
 
-`freesurfer_extract_rois.sh` also extracts measures of thickness, area, volume, curvature and folding from the cortical surface using the freesurfer command `mris_anatomical_stats`.
+    Note that it actually first multiplies the MD, L1, L23 and R2s files by 1000 before transforming them because freesurfer doesn't calculate past a few decimal places.
+
+2. Extract values for each region defined in a color look up table for each of the schemes listed above using the freesurfer command `mri_segstats`.
+
+3. Extract measures of thickness, area, volume, curvature and folding from the cortical surface using the freesurfer command `mris_anatomical_stats`.
 
 ### Combine values across subjects
 
