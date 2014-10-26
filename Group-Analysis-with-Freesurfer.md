@@ -7,7 +7,7 @@ It's heavily inspired by [this Freesurfer tutorial](https://surfer.nmr.mgh.harva
 `mris_preproc` is a wrapper command that primarily calls `mri_surf2surf`. There are many options, run with the `--help` flag for more details.
 
 ```bash
-mris_preproc \
+mris_preproc \ 
   --fsgd gender_age.fsgd                # Freesurfer group descriptor file (see more info below) \
   --target fsaverage                    # Target file to which all inputs will be aligned \
   --hemi lh                             # Hemisphere \
@@ -27,7 +27,7 @@ Briefly, an fsgd file contains a list of subjects and any behavioural data that 
 **An example command to smooth data that has been resampled to fsaverage space**
 
 ```bash
-mri_surf2surf 
+mri_surf2surf \
   --hemi lh                              # Hemisphere \
   --s fsaverage                          # Source and target subject \
   --sd $SUBJECTS_DIR                     # Set the subjects dir if it isn't already set \
@@ -70,8 +70,7 @@ mri_surf2surf
 >      should not be doing).
 > ```
 
-Note that the command `mris_preproc` which is a useful wrapper around `mri_surf2surf` and which is used to prepare multiple subjects for group analysis they suggest smoothing on the *target surface* rather than on the source surface. (In other words, they suggest smoothing after registration rather than before)
-
+Note that the command `mris_preproc` which is a useful wrapper around `mri_surf2surf` and which is used to prepare multiple subjects for group analysis they suggest smoothing on the *target surface* rather than on the source surface. (In other words, they suggest smoothing after registration rather than before).
 
 ## Combining multiple subjects
 
