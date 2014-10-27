@@ -6,13 +6,13 @@ It's heavily inspired by [this Freesurfer tutorial](https://surfer.nmr.mgh.harva
 
 `mris_preproc` is a wrapper command that primarily calls `mri_surf2surf`. There are many options, run with the `--help` flag for more details.
 
-```bash
-mris_preproc \ 
-  --fsgd gender_age.fsgd                # Freesurfer group descriptor file (see more info below) \
-  --target fsaverage                    # Target file to which all inputs will be aligned \
-  --hemi lh                             # Hemisphere \
-  --meas thickness                      # Surface measure to be represented in target space \
-  --out lh.gender_age.thickness.00.mgh  # Output file with one frame per subject
+```
+mris_preproc \
+  --fsgd gender_age.fsgd                `# Freesurfer group descriptor file (see more info below)` \
+  --target fsaverage                    `# Target file to which all inputs will be aligned` \
+  --hemi lh                             `# Hemisphere` \
+  --meas thickness                      `# Surface measure to be represented in target space` \
+  --out lh.gender_age.thickness.00.mgh  `# Output file with one frame per subject`
 ```
 
 
@@ -28,13 +28,13 @@ Briefly, an fsgd file contains a list of subjects and any behavioural data that 
 
 ```bash
 mri_surf2surf \
-  --hemi lh                              # Hemisphere \
-  --s fsaverage                          # Source and target subject \
-  --sd $SUBJECTS_DIR                     # Set the subjects dir if it isn't already set \
-  --sval lh.gender_age.thickness.00.mgh  # Input surface file - can be 3D or 4D \
-  --fwhm 10                              # Smooth surface to full width half maximum of (eg) 10 \
-  --cortex                               # Only smooth vertices that are within the cortex label \
-  --tval lh.gender_age.thickness.10B.mgh # Output surface file - will be same dimensions as the input file \
+  --hemi lh                              `# Hemisphere` \
+  --s fsaverage                          `# Source and target subject` \
+  --sd $SUBJECTS_DIR                     `# Set the subjects dir if it isn't already set` \
+  --sval lh.gender_age.thickness.00.mgh  `# Input surface file - can be 3D or 4D` \
+  --fwhm 10                              `# Smooth surface to full width half maximum of (eg) 10` \
+  --cortex                               `# Only smooth vertices that are within the cortex label` \
+  --tval lh.gender_age.thickness.10B.mgh `# Output surface file - will be same dimensions as the input file` \
 ```
 
 **Useful descriptions from the help documentation of `mri_surf2surf`**
