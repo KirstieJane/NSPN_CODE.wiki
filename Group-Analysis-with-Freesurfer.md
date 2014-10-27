@@ -16,7 +16,7 @@ mris_preproc \
 ```
 
 
-** Freesurfer group descriptor (fsgd) file
+### Freesurfer group descriptor (fsgd) file
 
 Note that you do not have to run `mris_preproc` with an fsgd file, but if you're going to conduct group analyses I'd strongly recommend that you create one as Freesurfer behaves much more predictably if you "play by their rules" and give each command the data in the format they suggest.
 
