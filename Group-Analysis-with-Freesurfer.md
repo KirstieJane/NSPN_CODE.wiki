@@ -91,3 +91,18 @@ For example:
   Additional useful flags are `--abs`, `--pos`, `--neg`
 
 There are a few other useful computations that this code performs such as `--sort`, `--vote`, `--rep N`, `--max-bonfcor`. See `mri_concat --help` for more detail.
+
+## Viewing surfaces in Freeview
+
+Here's a very useful example command for loading up overlays in Freeview. Note that when you enter the command properly all the surfaces after the `-f` flag are linked together - _there are no spaces or new lines permitted around the `:` symbol_. Here new lines have been inserted for ease of reading.
+
+```
+freeview \
+-f $SUBJECTS_DIR/fsaverage/surf/lh.inflated \
+:annot=aparc.annot \
+:annot_outline=1 \
+:overlay=lh.Age_Male.thickness.15.MEAN.mgh \
+:overlay_threshold=2,5 \
+-viewport 3d \
+-cam azimuth 180
+```
