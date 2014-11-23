@@ -106,3 +106,17 @@ freeview \
 -viewport 3d \
 -cam azimuth 180
 ```
+
+## Correcting for multiple comparisons
+
+If this is your command:
+
+```mri_glmfit-sim \
+  --glmdir lh.gender_age.glmdir \
+  --cache 4 neg \
+  --cwp  0.05\
+  --2spaces```
+
+The `4` represents your cluster forming threshold. This is equivalent to a p value of less than 0.0001. You might want to stick with a more liberal threshold of 1.3 which represents a p value of less than 0.05.
+
+The next step is to choose your p value *after cluster wise 
