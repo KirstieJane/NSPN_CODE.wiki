@@ -1,4 +1,4 @@
-## Required Installations
+### Required Installations
 
 1. Freesurfer
 2. [anaconda](http://continuum.io/downloads#all)
@@ -9,10 +9,10 @@
 
 Please note - if you try to google how to install either VTK or mayavi you will end up in a world of pain! Anaconda will be your friend...I hope!
 
-## Getting Kirstie's code
+### Getting Kirstie's code
 
 
-## Plotting parcellation values for the NSPN (308) parcellation
+### Plotting parcellation values for the NSPN (308) parcellation
 
 
  
@@ -22,6 +22,8 @@ Now, here's the help
 Document where the PNGs are saved.
 
 http://matplotlib.org/examples/color/colormaps_reference.html
+
+### Viewing the pictures you've made
 
 ```gthumb *png```
 
