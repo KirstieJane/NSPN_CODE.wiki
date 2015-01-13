@@ -1,6 +1,6 @@
 ### Required Installations
 
-1. Freesurfer
+1. [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 2. [anaconda](http://continuum.io/downloads#all)
 3. [VTK](http://www.vtk.org/VTK/resources/software.html#latestcand) by typing ```conda install vtk```
 4. [Mayavi](http://mayavi.sourceforge.net/install.html) by typing ```conda install mayavi```
