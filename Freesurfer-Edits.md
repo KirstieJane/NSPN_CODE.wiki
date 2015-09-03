@@ -70,4 +70,16 @@ Briefly:
                     ${SUBJECTS_DIR}/MRI0/surf/rh.pial:edgecolor=red \
                     ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
                     ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 
-            
+
+* Once you've created the control points you can view them along with all the other surfaces:
+
+        freeview -v ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
+                    ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
+                    ${SUBJECTS_DIR}/MRI0/mri/wm.mgz:colormap=heat:opacity=0.4 \
+                 -f ${SUBJECTS_DIR}/MRI0/surf/lh.white:edgecolor=yellow \
+                    ${SUBJECTS_DIR}/MRI0/surf/lh.pial:edgecolor=red \
+                    ${SUBJECTS_DIR}/MRI0/surf/rh.white:edgecolor=yellow \
+                    ${SUBJECTS_DIR}/MRI0/surf/rh.pial:edgecolor=red \
+                    ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
+                    ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 \
+                 -c ${SUBJECTS_DIR}/MRI0/tmp/control.dat
