@@ -75,7 +75,8 @@ Briefly:
     * [White matter edits on wm.mgz](http://freesurfer.net/fswiki/FsTutorial/WhiteMatterEdits_freeview)
     * [Adding control points](http://freesurfer.net/fswiki/FsTutorial/ControlPoints_freeview)
 
-* Once you've created the control points you can view them along with all the other surfaces:
+* Once you've created the control points save them as ```${SUBJECTS_DIR}/MRI0/tmp/control.dat```
+* You can view the control points along with all the other surfaces:
 
         freeview -v ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
                     ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
@@ -87,3 +88,8 @@ Briefly:
                     ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
                     ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 \
                  -c ${SUBJECTS_DIR}/MRI0/tmp/control.dat
+
+* When your white matter edits and control points are saved, run the recon-all command to re-make the surfaces
+
+        recon-all -autorecon2-cp -autorecon3 -subjid MRI0
+
