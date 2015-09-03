@@ -15,7 +15,7 @@ Start by setting a few useful variables so your work goes more smoothly
     echo SUB: ${sub}
 
     # Set the SUBJECTS_DIR variable
-    SUBJECTS_DIR=/home/kw401/UCHANGE/COMPLETE/SUB_DATA/${sub}/SURFER/
+    SUBJECTS_DIR=/work/imagingG/NSPN/workspaces/kw401/UCHANGE/COMPLETE/SUB_DATA/${sub}/SURFER/
     
     # and make that directory
     mkdir -p ${SUBJECTS_DIR}
