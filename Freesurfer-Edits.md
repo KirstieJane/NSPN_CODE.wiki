@@ -1,7 +1,5 @@
 While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
 
-## INSERT IMAGE OF ERRORS
-
 There are two main steps to fixing these errors:
 * Fixing the brain mask
 * Fixing the white matter surface
@@ -48,3 +46,7 @@ Briefly:
     * Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
     * Use the mouse to fill in the parts of the brain mask that are not currently included
     * Save the brainmask file 
+* When you're done, quit Freeview and re-make the brainmask.mgz file:
+        mris_calc --output ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
+                   ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
+                   masked ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz
