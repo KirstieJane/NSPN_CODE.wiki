@@ -4,8 +4,6 @@ There are two main steps to fixing these errors:
 * Fixing the brain mask
 * Fixing the white matter surface
 
-Note: You'll want to start by making sure you have the latest version of freeview - check http://freesurfer.net/fswiki/Download for information
-
 ### Setting up the terminal
 
 Start by setting a few useful variables so your work goes more smoothly
@@ -39,7 +37,7 @@ Briefly:
 
 * Scroll down to the inferior aspects of the temporal lobes and look for any parts of the brain that are not included in the mask
 * If there are errors then you have to manually edit the mask:
-    * Click on the Recon Edit logo and increase the brush size to around 10
+    * Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
     * Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
     * Use the mouse to fill in the parts of the brain mask that are not currently included
     * Save the brainmask file 
