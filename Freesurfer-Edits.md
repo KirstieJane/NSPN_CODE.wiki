@@ -36,11 +36,16 @@ Briefly:
                     ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz:colormap=heat:opacity=0.4
 
 * Scroll down to the inferior aspects of the temporal lobes and look for any parts of the brain that are not included in the mask
-* If there are errors then you have to manually edit the mask:
-    * Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
-    * Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
-    * Use the mouse to fill in the parts of the brain mask that are not currently included
-    * Save the brainmask file 
+* If there are errors you have two options:
+    * Close freeview and re-run the skull strip step of recon-all with a higher watershed value (eg: 60):
+    
+        recon-all -skullstrip -wsthresh 60 -clean-bm -subjid MRI0
+
+    * Manually edit the mask:
+        * Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
+        * Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
+        * Use the mouse to fill in the parts of the brain mask that are not currently included
+        * Save the brainmask file 
 * When you're done, quit Freeview and re-make the brainmask.mgz file:
 
         mris_calc --output ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
