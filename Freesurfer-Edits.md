@@ -71,6 +71,10 @@ Briefly:
                     ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
                     ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 
 
+* There are two edits that you're looking for now:
+    * [White matter edits on wm.mgz](http://freesurfer.net/fswiki/FsTutorial/WhiteMatterEdits_freeview)
+    * [Adding control points](http://freesurfer.net/fswiki/FsTutorial/ControlPoints_freeview)
+
 * Once you've created the control points you can view them along with all the other surfaces:
 
         freeview -v ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
