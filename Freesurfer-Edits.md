@@ -4,6 +4,8 @@ There are two main steps to fixing these errors:
 * Fixing the brain mask
 * Fixing the white matter surface
 
+Note: You'll want to start by making sure you have the latest version of freeview - check http://freesurfer.net/fswiki/Download for information
+
 ### Setting up the terminal
 
 Start by setting a few useful variables so your work goes more smoothly
