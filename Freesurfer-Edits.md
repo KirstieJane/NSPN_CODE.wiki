@@ -47,6 +47,12 @@ Briefly:
     * Use the mouse to fill in the parts of the brain mask that are not currently included
     * Save the brainmask file 
 * When you're done, quit Freeview and re-make the brainmask.mgz file:
+
         mris_calc --output ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
                    ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
                    masked ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz
+
+* Then run the recon-all command to re-make the surfaces
+
+        recon-all -autorecon2-cp -autorecon3 -subjid MRI0
+
