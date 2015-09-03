@@ -1,0 +1,48 @@
+While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
+
+## INSERT IMAGE OF ERRORS
+
+There are two main steps to fixing these errors:
+* Fixing the brain mask
+* Fixing the white matter surface
+
+### Setting up the terminal
+
+Start by setting a few useful variables so your work goes more smoothly
+
+    # Save the nspnID as sub
+    sub=12345
+
+    # Print the nspnID to screen
+    echo SUB: ${sub}
+
+    # Set the SUBJECTS_DIR variable
+    SUBJECTS_DIR=/home/kw401/UCHANGE/COMPLETE/SUB_DATA/${sub}/SURFER/
+    
+    # and make that directory
+    mkdir -p ${SUBJECTS_DIR}
+
+    # Copy the data from 1.0-preprocessed to the directory you're working in
+    source_dir=/work/imagingG/NSPN/data_ready/1.0-preprocessed/*/SURFER/*/${sub}/MRI0
+    cp -r ${source_dir} ${SUBJECTS_DIR}
+
+
+### Fixing the brain mask
+
+The full instructions for fixing the brain mask can be found [here](http://freesurfer.net/fswiki/FsTutorial/SkullStripFix_freeview).
+
+Briefly:
+* Open up the T1.mgz image in greyscale and the brainmask.mgz image with the heat colormap and at 40% opacity in [Freeview](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeviewGuide/FreeviewGeneralUsage/FreeviewQuickStart)
+
+        freeview -v ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
+                    ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz:colormap=heat:opacity=0.4
+
+* Scroll down to the inferior aspects of the temporal lobes and look for any parts of the brain that are not included in the mask
+* If you see brain regions that aren't included quit freeview and up the watershed to 40 by running
+
+        recon-all -skullstrip -wsthresh 40 -clean-bm -subjid MRI0
+
+* Click on the Recon Edit logo and increase the brush size to around 10
+* Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
+* Use the mouse to fill in the parts of the brain mask that are not currently included
+* Save the brainmask file 
