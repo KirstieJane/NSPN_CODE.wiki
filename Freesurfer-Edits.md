@@ -39,7 +39,7 @@ Briefly:
 * If there are errors you have two options:
     * Close freeview and re-run the skull strip step of recon-all with a higher watershed value (eg: 60):
     
-        recon-all -skullstrip -wsthresh 60 -clean-bm -subjid MRI0
+            recon-all -skullstrip -wsthresh 60 -clean-bm -subjid MRI0
 
     * Manually edit the mask:
         * Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
