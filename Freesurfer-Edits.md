@@ -100,6 +100,9 @@ Briefly:
 
         recon-all -autorecon2-cp -autorecon3 -subjid MRI0
 
+    Note that when you run the command you may be asked to remove the ```IsRunning.lh+rh``` file by typing
+
+        rm ${SUBJECTS_DIR}/MRI0/scripts/IsRunning.lh+rh
 
 
 
