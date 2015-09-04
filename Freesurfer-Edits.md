@@ -24,6 +24,13 @@ Start by setting a few useful variables so your work goes more smoothly
     source_dir=/work/imagingG/NSPN/data_ready/1.0-preprocessed/*/SURFER/*/${sub}/MRI0
     cp -r ${source_dir} ${SUBJECTS_DIR}
 
+It may be the case that when you create a directory you need to re-set the permissions to allow your fellow researchers to access it, using the command:
+
+    chown <userID>:<groupID> directory_name
+
+    # For example:
+    chown kw401:nspn 12345
+
 
 ### Fixing the brain mask
 
@@ -92,4 +99,7 @@ Briefly:
 * When your white matter edits and control points are saved, run the recon-all command to re-make the surfaces
 
         recon-all -autorecon2-cp -autorecon3 -subjid MRI0
+
+
+
 
