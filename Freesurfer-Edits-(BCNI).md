@@ -4,7 +4,7 @@ There are two main steps to fixing these errors:
 * Fixing the brain mask
 * Fixing the white matter surface
 
-These instructions are for if you're using the BCNI for your edits. However, if possible you should consider using the HPC because everything runs much more smoothly there! The instructions can be found [here](https://github.com/KirstieJane/NSPN_CODE/wiki/Freesurfer-Edits-HPC).
+These instructions are for if you're using the BCNI for your edits. However, if possible you should consider using the HPC because everything runs much more smoothly there! The instructions can be found [here](https://github.com/KirstieJane/NSPN_CODE/wiki/Freesurfer-Edits-(HPC)).
 
 ### Setting up the terminal
 
