@@ -37,21 +37,34 @@ Start by setting a few useful variables so your work goes more smoothly
 
 ### Edit the brainmask, wm volume and add control points
 
-The full instructions for fixing the brain mask can be found [here](http://freesurfer.net/fswiki/FsTutorial/SkullStripFix_freeview).
+We're going to conduct these three edits at the same time as they affect different regions within the brain
+    * **brainmask.mgz** - look for problems with the dura being included inside the pial surface
+    * **wm.mgz** - look for white matter hyperintensities inside deep(-ish) white matter
+    * **control.dat** - look for parts of white matter that have been mistakenly classes as cortex
 
-To manually edit the mask:
-
-    * Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
-    * Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
-    * Use the mouse to fill in the parts of the brain mask that are not currently included
-    * OR press shift when you click the mouse to remove part of the dura that has been included
-    * Save the brainmask file 
-
-To manually edit the white matter follow these two sets of instructions:
+The full instructions for fixing these edits are:
+    * [brainmask.mgz edits](http://freesurfer.net/fswiki/FsTutorial/SkullStripFix_freeview).
     * [White matter edits on wm.mgz](http://freesurfer.net/fswiki/FsTutorial/WhiteMatterEdits_freeview)
     * [Adding control points](http://freesurfer.net/fswiki/FsTutorial/ControlPoints_freeview)
 
-Once you've created the control points save them as ```${SUBJECTS_DIR}/MRI0/tmp/control.dat```
+To manually edit the mask:
+
+* Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
+* If you're editing the **brainmask** file then:
+    * Make sure ```brainmask.mgz``` is highlighted in the list on the left side of the screen
+    * Use the mouse to fill in the parts of the brain mask that are not currently included
+    * OR press shift when you click the mouse to remove part of the dura that has been included
+    * Save the ```brainmask.mgz``` file 
+* If you're editing the **wm.mgz** file then:
+    * Make sure ```wm.mgz``` is highlighted in the list on the left side of the screen
+    * Use the mouse to fill in regions that have not been classed as white matter but should have been
+    * OR press shift when you click the mouse to tell ```recon-all``` that a voxel is definitely *not* white matter
+    * Save the ```wm.mgz``` file 
+* If you're creating **control points** then:
+    * Open a new points set
+    * Click in the parts of white matter that have been mislabeled as cortex to add a point
+    * Press shift and click to remove a control point
+    * Save the control points as ```${SUBJECTS_DIR}/MRI0/tmp/control.dat```
 
 If you need to you can view the control points along with all the other surfaces:
 
@@ -66,3 +79,7 @@ If you need to you can view the control points along with all the other surfaces
                     ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 \
                  -c ${SUBJECTS_DIR}/MRI0/tmp/control.dat
 
+
+### Update the google drive document
+
+[Here is the link](https://docs.google.com/spreadsheets/d/1ro3dPek-h-Jh-jGFqOOcpEa51lW-oq51QzcjPcjkXhw)/edit?usp=sharing
