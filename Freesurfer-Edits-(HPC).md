@@ -109,15 +109,15 @@ Briefly:
 
 * Open up the T1.mgz, brainmask.mgz and wm.mgz volumes, and overlay the left and right pial and white matter surfaces in freeview:
 
-        freeview -v ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
-                    ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
-                    ${SUBJECTS_DIR}/MRI0/mri/wm.mgz:colormap=heat:opacity=0.4 \
-                 -f ${SUBJECTS_DIR}/MRI0/surf/lh.white:edgecolor=yellow \
-                    ${SUBJECTS_DIR}/MRI0/surf/lh.pial:edgecolor=red \
-                    ${SUBJECTS_DIR}/MRI0/surf/rh.white:edgecolor=yellow \
-                    ${SUBJECTS_DIR}/MRI0/surf/rh.pial:edgecolor=red \
-                    ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
-                    ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 
+        vglrun freeview -v ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
+                           ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
+                           ${SUBJECTS_DIR}/MRI0/mri/wm.mgz:colormap=heat:opacity=0.4 \
+                        -f ${SUBJECTS_DIR}/MRI0/surf/lh.white:edgecolor=yellow \
+                           ${SUBJECTS_DIR}/MRI0/surf/lh.pial:edgecolor=red \
+                           ${SUBJECTS_DIR}/MRI0/surf/rh.white:edgecolor=yellow \
+                           ${SUBJECTS_DIR}/MRI0/surf/rh.pial:edgecolor=red \
+                           ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
+                           ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 
 
 * There are two edits that you're looking for now:
     * [White matter edits on wm.mgz](http://freesurfer.net/fswiki/FsTutorial/WhiteMatterEdits_freeview)
