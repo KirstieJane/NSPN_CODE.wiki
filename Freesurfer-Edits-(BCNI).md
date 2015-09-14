@@ -37,15 +37,17 @@ Start by setting a few useful variables so your work goes more smoothly
 
 ### Edit the brainmask, wm volume and add control points
 
-We're going to conduct these three edits at the same time as they affect different regions within the brain
-    * **brainmask.mgz** - look for problems with the dura being included inside the pial surface
-    * **wm.mgz** - look for white matter hyperintensities inside deep(-ish) white matter
-    * **control.dat** - look for parts of white matter that have been mistakenly classes as cortex
+We're going to conduct these three edits at the same time as they affect different regions within the brain:
+
+- **brainmask.mgz** - look for problems with the dura being included inside the pial surface
+- **wm.mgz** - look for white matter hyperintensities inside deep(-ish) white matter
+- **control.dat** - look for parts of white matter that have been mistakenly classes as cortex
 
 The full instructions for fixing these edits are:
-    * [brainmask.mgz edits](http://freesurfer.net/fswiki/FsTutorial/SkullStripFix_freeview).
-    * [White matter edits on wm.mgz](http://freesurfer.net/fswiki/FsTutorial/WhiteMatterEdits_freeview)
-    * [Adding control points](http://freesurfer.net/fswiki/FsTutorial/ControlPoints_freeview)
+
+* [brainmask.mgz edits](http://freesurfer.net/fswiki/FsTutorial/SkullStripFix_freeview).
+* [White matter edits on wm.mgz](http://freesurfer.net/fswiki/FsTutorial/WhiteMatterEdits_freeview)
+* [Adding control points](http://freesurfer.net/fswiki/FsTutorial/ControlPoints_freeview)
 
 To manually edit the mask:
 
@@ -82,4 +84,4 @@ If you need to you can view the control points along with all the other surfaces
 
 ### Update the google drive document
 
-[Here is the link](https://docs.google.com/spreadsheets/d/1ro3dPek-h-Jh-jGFqOOcpEa51lW-oq51QzcjPcjkXhw)/edit?usp=sharing
+[Here is the link](https://docs.google.com/spreadsheets/d/1ro3dPek-h-Jh-jGFqOOcpEa51lW-oq51QzcjPcjkXhw/edit?usp=sharing)
