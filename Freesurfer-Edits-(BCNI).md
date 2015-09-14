@@ -81,6 +81,11 @@ If you need to you can view the control points along with all the other surfaces
                     ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 \
                  -c ${SUBJECTS_DIR}/MRI0/tmp/control.dat
 
+### Change the ownership for the files you've edited
+
+    chown ${USER}:nspn ${SUBJECTS_DIR}/MRI0/mri/wm.mgz
+    chown ${USER}:nspn ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz
+    chown ${USER}:nspn ${SUBJECTS_DIR}/MRI0/tmp/control.dat
 
 ### Update the google drive document
 
