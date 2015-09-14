@@ -40,6 +40,7 @@ Start by setting a few useful variables so your work goes more smoothly
 The full instructions for fixing the brain mask can be found [here](http://freesurfer.net/fswiki/FsTutorial/SkullStripFix_freeview).
 
 To manually edit the mask:
+
     * Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
     * Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
     * Use the mouse to fill in the parts of the brain mask that are not currently included
