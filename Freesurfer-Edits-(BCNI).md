@@ -34,20 +34,23 @@ Start by setting a few useful variables so your work goes more smoothly
                     ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
                     ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 
 
+
+### Edit the brainmask, wm volume and add control points
+
 The full instructions for fixing the brain mask can be found [here](http://freesurfer.net/fswiki/FsTutorial/SkullStripFix_freeview).
 
-* To manually edit the mask:
+To manually edit the mask:
     * Click on the Recon Edit logo (or on the voxel edit logo and click the "recon editing" box) then increase the brush size to around 10
     * Make sure that **brainmask.mgz** is highlighted in the list on the left side of the screen
     * Use the mouse to fill in the parts of the brain mask that are not currently included
     * OR press shift when you click the mouse to remove part of the dura that has been included
     * Save the brainmask file 
 
-* To manually edit the white matter follow these two sets of instructions:
+To manually edit the white matter follow these two sets of instructions:
     * [White matter edits on wm.mgz](http://freesurfer.net/fswiki/FsTutorial/WhiteMatterEdits_freeview)
     * [Adding control points](http://freesurfer.net/fswiki/FsTutorial/ControlPoints_freeview)
 
-* Once you've created the control points save them as ```${SUBJECTS_DIR}/MRI0/tmp/control.dat```
+Once you've created the control points save them as ```${SUBJECTS_DIR}/MRI0/tmp/control.dat```
 
 If you need to you can view the control points along with all the other surfaces:
 
